@@ -1,2 +1,2 @@
-# roly-poly-press-kit
+# Roly Poly press kit
 Static hosting for the Roly Poly press kit.
